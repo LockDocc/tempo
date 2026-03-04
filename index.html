@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nosso Tempo</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <canvas id="sky"></canvas>
+
+  <header>
+    <div class="wrap top">
+      <div class="title">
+        <h1 id="pageTitle">Nosso Tempo</h1>
+        <p id="subtitle">Algumas coisas não passam… só ficam mais bonitas com o tempo.</p>
+      </div>
+
+      <div class="clock" aria-label="Relógio ao vivo">
+        <span class="dot" aria-hidden="true"></span>
+        <div>
+          <div class="time" id="timeNow">--:--:--</div>
+          <div class="date" id="dateNow">--/--/----</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap grid">
+    <section class="card hero">
+      <h2 id="heroTitle">Um relógio não mede o que eu sinto</h2>
+      <p id="heroText">
+        Mas ele ajuda a lembrar uma coisa: cada segundo ao seu lado vale mais do que qualquer pressa do mundo.
+      </p>
+
+      <div class="buttons">
+        <button class="primary" id="btnTravel">⏳ Viajar no tempo</button>
+        <button id="btnSecret">🔒 Revelar segredo</button>
+        <button id="btnRewind">⏪ Voltar 10s</button>
+        <button id="btnForward">⏩ Avançar 10s</button>
+      </div>
+
+      <div class="meter" aria-label="Contador do nosso tempo">
+        <div class="stat">
+          <span>Tempo desde <strong id="sinceLabel">o nosso início</strong>:</span>
+          <span id="sinceCounter">—</span>
+        </div>
+        <div class="bar"><div class="fill" id="sinceFill"></div></div>
+
+        <div class="stat">
+          <span>Batimentos do meu coração hoje (estimativa):</span>
+          <span id="beats">—</span>
+        </div>
+      </div>
+
+      <div class="secret" id="secretBox">
+        <strong>Segredo:</strong>
+        <div id="secretText" class="secretText"></div>
+      </div>
+    </section>
+
+    <aside class="card timeline">
+      <div class="timelineTop">
+        <h3>Linha do tempo</h3>
+        <small>(clique em um momento)</small>
+      </div>
+      <div class="line" id="timeline"></div>
+    </aside>
+  </main>
+
+  <footer class="wrap footer" id="footerText">
+    Feito com carinho, no ritmo do nosso tempo. 🕰️
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Detalhes do momento">
+    <div class="modalBox">
+      <div class="modalTop">
+        <div>
+          <h4 id="modalTitle">Momento</h4>
+          <p id="modalWhen">—</p>
+        </div>
+        <button class="x" id="modalClose" aria-label="Fechar">✕</button>
+      </div>
+      <div class="modalBody" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
